@@ -1,0 +1,5 @@
+homepage: "https://okeep.io/analytics"
+documentation: "https://github.com/alexdx2/okeep-gtm-template#readme"
+versions:
+  - sha: 8ef310aec1fe12c68201ef922d9832b21cdebb1d
+    changeNotes: "First release: load OKeep from the site's GTM container, Google consent mode aware"
